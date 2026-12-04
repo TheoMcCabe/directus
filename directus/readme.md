@@ -67,6 +67,12 @@ One click. Fully provisioned with PostgreSQL, Redis, and S3-compatible storage, 
 
 [![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/deploy/directus-official?referralCode=b2RDZT)
 
+### Deploy on Weeny.Cloud
+
+A community template with PostgreSQL and persistent uploads on a VM. The [setup guide](https://weeny.cloud/recipes/directus) covers signing in to Studio over private HTTPS.
+
+[![Deploy on Weeny.Cloud](https://weeny.cloud/deploy-on-weeny-cloud.svg)](https://weeny.cloud/deploy/directus)
+
 ---
 
 ## 🙋 Community Help
